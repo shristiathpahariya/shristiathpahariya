@@ -29,8 +29,9 @@ Here are some ideas to get you started:
 🌦️ **Weather in Kathmandu** — updated every hour
 | 🌡️ Temp | 🤔 Feels Like | ☁️ Condition | 💧 Humidity | 💨 Wind |
 |--------|-------------|------------|-----------|------|
-| 3°C | 1°C | Smoky haze | 86% | 4 km/h |
+| 4°C | 1°C | Smoky haze | 73% | 4 km/h |
 <!-- WEATHER_END -->
+
 
 
 
